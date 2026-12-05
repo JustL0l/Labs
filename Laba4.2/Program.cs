@@ -1,4 +1,4 @@
-﻿Random rnd = new Random();
+Random rnd = new Random();
 Console.Write("введите количество строк: ");
 int n = int.Parse(Console.ReadLine()!);
 Console.Write("введите количество столбцов: ");
@@ -15,9 +15,7 @@ for (int i = 0; i < mas.GetLength(0); i++)
     Console.WriteLine();
 }
 Console.WriteLine();
-
 int max = 0;
-
 for (int j = 0; j < mas.GetLength(1); j++)
 {
     int k1 = 1;
