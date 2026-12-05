@@ -1,24 +1,26 @@
-﻿//12 уровень высокий уровень
+//12 уровень высокий уровень
 
-int[] mas = new int[3];
-Console.WriteLine("введите три числа: ");
-for (int i = 0; i < 3; i++)
+Console.Write("введите размер массива: ");
+int n = int.Parse(Console.ReadLine());
+int[] mas = new int[n];
+Console.WriteLine("введите числа: ");
+for (int i = 0; i < mas.Length; i++)
 {
     mas[i] = int.Parse(Console.ReadLine());
 }
-if (mas[0] == mas[1])
+int k = 0;
+for (int i = 0; i < mas.Length - 1; i++)
 {
-    Console.WriteLine("одинаковые элементы: 1-й и 2-й");
+    for (int j = i + 1; j < mas.Length; j++)
+    {
+        if (mas[i] == mas[j])
+        {
+            Console.WriteLine($"одинаковые элементы: {i + 1}-й и {j + 1}-й");
+            k++;
+        }
+    }
 }
-else if (mas[0] == mas[2])
+if (k == 0)
 {
-    Console.WriteLine("одинаковые элементы: 1-й и 3-й");
-}
-else if (mas[1] == mas[2])
-{
-    Console.WriteLine("одинаковые элементы: 2-й и 3-й");
-}
-else
-{
-    Console.WriteLine(" нет одинаковых элементов");
+    Console.WriteLine("нет одинаковых элементов");
 }
