@@ -1,4 +1,5 @@
-﻿Console.Write("введите количество товаров: ");
+//18 вариант средний уровень
+Console.Write("введите количество товаров: ");
 int n = int.Parse(Console.ReadLine()!);
 Product[] products = new Product[n];
 for (int i = 0; i < n; i++)
