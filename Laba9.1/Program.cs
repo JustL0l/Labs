@@ -3,10 +3,10 @@ double m = double.Parse(Console.ReadLine()!);
 Console.Write("введите стоимость одной минуты: ");
 double p = double.Parse(Console.ReadLine()!);
 
-Zvonok zvonok = new Zvonok(m, p);
-zvonok.Print();
+Call call = new Call(m, p);
+call.Print();
 
-class Zvonok
+class Call
 {
     private double minutes;
     public double Minutes
@@ -22,7 +22,7 @@ class Zvonok
         set { if (value > 0) price = value; }
     }
 
-    public Zvonok(double _m, double _p)
+    public Call(double _m, double _p)
     {
         Minutes = _m;
         Price = _p;
