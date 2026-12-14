@@ -1,10 +1,10 @@
-﻿Console.Write("введите продолжительность разговора (в минутах): ");
+Console.Write("введите продолжительность разговора (в минутах): ");
 double m = double.Parse(Console.ReadLine()!);
 Console.Write("введите стоимость одной минуты: ");
 double p = double.Parse(Console.ReadLine()!);
 
 Call call = new Call(m, p);
-call.Print();
+Console.WriteLine(call);
 
 class Call
 {
@@ -33,8 +33,8 @@ class Call
         return minutes * price;
     }
 
-    public void Print()
+    public override string ToString()
     {
-        Console.WriteLine($"разговор длительностью {minutes} минут по цене {price} руб./мин. стоит {TotalCost()} руб.");
+        return $"разговор длительностью {minutes} минут по цене {price} руб./мин. стоит {TotalCost()} руб.";
     }
 }
