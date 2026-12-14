@@ -3,10 +3,10 @@ double m = double.Parse(Console.ReadLine()!);
 Console.Write("введите стоимость одной минуты: ");
 double p = double.Parse(Console.ReadLine()!);
 
-Call call = new Call(m, p);
-Console.WriteLine(call);
+Zvonok zvonok = new Zvonok(m, p);
+zvonok.Print();
 
-class Call
+class Zvonok
 {
     private double minutes;
     public double Minutes
@@ -22,7 +22,7 @@ class Call
         set { if (value > 0) price = value; }
     }
 
-    public Call(double _m, double _p)
+    public Zvonok(double _m, double _p)
     {
         Minutes = _m;
         Price = _p;
@@ -33,8 +33,8 @@ class Call
         return minutes * price;
     }
 
-    public override string ToString()
+    public void Print()
     {
-        return $"разговор длительностью {minutes} минут по цене {price} руб./мин. стоит {TotalCost()} руб.";
+        Console.WriteLine($"разговор длительностью {minutes} минут по цене {price} руб./мин. стоит {TotalCost()} руб.");
     }
 }
